@@ -1,6 +1,7 @@
-Captain’s Companion 1.0.0-captain.1 for Fire TV
+Captain’s Companion 1.0.0-captain.2 for Fire TV
 Based on PhairPlay v1.0.0-alpha.10 by mazer666 and contributors.
 https://github.com/mazer666/PhairPlay/tree/v1.0.0-alpha.10
 Changes include Avery artwork, branding, distinct application ID and Fire OS 5 compatibility.
 See LICENSE.txt for the Apache License 2.0. Artwork is specific to this edition.
 Includes Apple Lossless Audio Codec (Apple Inc.), RPiPlay components, AndroidX, Kotlin, kotlinx.coroutines, Timber, Bouncy Castle and dd-plist.
+Direct video playback uses AndroidX Media3 ExoPlayer and HLS 1.4.1, Apache License 2.0.

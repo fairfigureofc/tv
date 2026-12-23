@@ -1,0 +1,9 @@
+Captain’s Companion • Privacy
+
+This receiver uses your local network for discovery, pairing and casting. During direct video playback, the TV requests the media from the address supplied by the sender. The media host can see the request, including the TV’s network address. Use a trusted network and enable the pairing PIN.
+
+The receiver stores settings and pairing information on the device. No Avery account, payment or advertising service is required. There is no analytics service.
+
+When you select Check for updates, the app requests the current build number from fairfigureofc.github.io. It requests the APK only after you confirm a newer version. GitHub receives normal HTTPS request information, including your IP address. The update request does not include media, playlists, viewing history or account credentials. Opening this notice also contacts GitHub.
+
+The Android package installer handles installation. Installation permissions can be disabled after an update.
